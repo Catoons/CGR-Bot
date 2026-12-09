@@ -1,14 +1,17 @@
-# Version 2026.2
+# Version 2026.3
 import json
 import os
 
 import discord
 
 from datetime import datetime, timedelta
+from dotenv import load_dotenv
 
 from discord import app_commands
 from discord.ext import commands, tasks
 
+# Load .env so Python can read it
+load_dotenv()
 DISCORD_BOT_TOKEN = os.environ["DISCORD_BOT_TOKEN"]
 READY_TO_EDIT_CHANNEL_ID = int(os.environ["READY_TO_EDIT_CHANNEL_ID"])
 
